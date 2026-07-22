@@ -37,7 +37,7 @@
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/SuryaAutomation-dev/local-document-qa.git
+git clone https://github.com/sawtrader/local-document-qa.git
 cd local-document-qa
 ```
 
