@@ -10,6 +10,11 @@
 
 ---
 
+📸 Demo
+
+<img width="1917" height="930" alt="Local Documents Q A" src="https://github.com/user-attachments/assets/39100e74-c469-4724-b65a-848dc7d85f70" />
+
+
 ## ✨ Features
 
 - **Upload any PDF** — supports single or multiple documents
@@ -82,9 +87,14 @@ Open your browser at `http://127.0.0.1:7860`
 
 ## 📋 Project Structure
 local-document-qa/
+
+
 ├── rag_engine.py   # RAG logic (embed, store, retrieve, answer)
+
 ├── app.py          # Gradio UI
+
 └── README.md
+
 ---
 
 *Built with Python + Local LLM | GPU-accelerated on NVIDIA RTX 3060*
