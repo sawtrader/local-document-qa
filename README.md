@@ -97,4 +97,4 @@ local-document-qa/
 
 ---
 
-*Built with Python + Local LLM | GPU-accelerated on NVIDIA RTX 3060*
+*Built with Python + Local LLM | GPU-accelerated on NVIDIA RTX 3060 - created by Surya Adriwiranata*
